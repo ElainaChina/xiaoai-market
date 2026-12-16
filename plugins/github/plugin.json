@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "github",
+  "name": "GitHub 搜索",
+  "version": "1.0.0",
+  "description": "搜仓库 / 看仓库信息（公开接口，免密钥，每小时 60 次）",
+  "author": "小艾",
+  "homepage": "https://github.com",
+  "baseUrl": "https://api.github.com",
+  "headers": { "Accept": "application/vnd.github+json" },
+  "actions": [
+    {
+      "name": "repos",
+      "label": "搜仓库",
+      "description": "按关键词搜 GitHub 仓库，按星数排序，返回名称、星数、简介",
+      "path": "/search/repositories?q={{q}}&sort=stars&order=desc&per_page=10",
+      "params": [
+        { "name": "q", "description": "关键词，如 android llm", "required": true }
+      ]
+    },
+    {
+      "name": "repo",
+      "label": "仓库详情",
+      "description": "看某个仓库的星数、语言、最近更新、简介",
+      "path": "/repos/{{owner}}/{{repo}}",
+      "params": [
+        { "name": "owner", "description": "作者或组织，如 ElainaChina", "required": true },
+        { "name": "repo", "description": "仓库名，如 xiaoai", "required": true }
+      ]
+    }
+  ]
+}

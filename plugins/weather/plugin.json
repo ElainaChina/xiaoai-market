@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "weather",
+  "name": "天气",
+  "version": "1.0.0",
+  "description": "查任意城市的天气与预报（wttr.in，免密钥）",
+  "author": "小艾",
+  "homepage": "https://wttr.in",
+  "baseUrl": "https://wttr.in",
+  "actions": [
+    {
+      "name": "now",
+      "label": "现在天气",
+      "description": "查询某个城市当前的天气、温度、风、湿度",
+      "path": "/{{city}}?format=j1",
+      "params": [
+        { "name": "city", "description": "城市名，中文也行（如 厦门、Beijing）", "required": true }
+      ]
+    },
+    {
+      "name": "text",
+      "label": "一句话天气",
+      "description": "用一行文字给出某城市当前天气，适合直接转述给用户",
+      "path": "/{{city}}?format=%l:+%c+%t+%f+%w+%h",
+      "params": [
+        { "name": "city", "description": "城市名，中文也行", "required": true }
+      ]
+    }
+  ]
+}

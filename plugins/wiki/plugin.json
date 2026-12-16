@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "wiki",
+  "name": "维基百科",
+  "version": "1.0.0",
+  "description": "取中文维基百科条目的摘要（免密钥）",
+  "author": "小艾",
+  "homepage": "https://zh.wikipedia.org",
+  "baseUrl": "https://zh.wikipedia.org",
+  "actions": [
+    {
+      "name": "summary",
+      "label": "条目摘要",
+      "description": "给一个条目名，返回它的简介、封面图和链接",
+      "path": "/api/rest_v1/page/summary/{{title}}",
+      "params": [
+        { "name": "title", "description": "条目名，如 鲸、厦门市、Transformer_(机器学习)", "required": true }
+      ]
+    }
+  ]
+}

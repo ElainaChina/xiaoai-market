@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "fx",
+  "name": "汇率",
+  "version": "1.0.0",
+  "description": "查货币汇率（frankfurter.app，欧洲央行数据，免密钥）",
+  "author": "小艾",
+  "homepage": "https://www.frankfurter.app",
+  "baseUrl": "https://api.frankfurter.app",
+  "actions": [
+    {
+      "name": "latest",
+      "label": "最新汇率",
+      "description": "1 单位基准货币换多少目标货币",
+      "path": "/latest?from={{from}}&to={{to}}",
+      "params": [
+        { "name": "from", "description": "基准货币代码，如 CNY、USD", "required": true },
+        { "name": "to", "description": "目标货币代码，如 USD、EUR、JPY", "required": true }
+      ]
+    }
+  ]
+}

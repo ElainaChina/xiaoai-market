@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "name": "小艾插件市场",
+  "updated": "2026-12-16",
+  "plugins": [
+    {
+      "id": "weather",
+      "name": "天气",
+      "version": "1.0.0",
+      "description": "查任意城市的天气与预报，中文城市名可用",
+      "author": "小艾",
+      "category": "生活",
+      "manifest": "https://raw.githubusercontent.com/ElainaChina/xiaoai-market/main/plugins/weather/plugin.json"
+    },
+    {
+      "id": "wiki",
+      "name": "维基百科",
+      "version": "1.0.0",
+      "description": "取中文维基条目摘要，适合让智能体快速查概念",
+      "author": "小艾",
+      "category": "知识",
+      "manifest": "https://raw.githubusercontent.com/ElainaChina/xiaoai-market/main/plugins/wiki/plugin.json"
+    },
+    {
+      "id": "github",
+      "name": "GitHub 搜索",
+      "version": "1.0.0",
+      "description": "搜仓库、看仓库详情（公开接口免密钥）",
+      "author": "小艾",
+      "category": "工具",
+      "manifest": "https://raw.githubusercontent.com/ElainaChina/xiaoai-market/main/plugins/github/plugin.json"
+    },
+    {
+      "id": "fx",
+      "name": "汇率",
+      "version": "1.0.0",
+      "description": "货币汇率换算（欧洲央行数据）",
+      "author": "小艾",
+      "category": "工具",
+      "manifest": "https://raw.githubusercontent.com/ElainaChina/xiaoai-market/main/plugins/fx/plugin.json"
+    }
+  ]
+}
