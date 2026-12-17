@@ -8,12 +8,12 @@
       "id": "shenshen",
       "name": "鲸鱼娘 · 完整",
       "version": "4.0.0",
-      "description": "26 段动作 / 24fps：摸头、戳、被拎起、睡觉三段、工作状态六段、随机小动作、闲逛",
+      "description": "27 段动作 / 24fps / 288×324 高清：摸头、戳、被拎起、睡觉三段、工作状态六段、随机小动作、闲逛",
       "author": "原案 @上善无形 · 女仆装 @ZipZipPipe（社区二创）",
       "license": "CC BY-NC-SA 4.0",
-      "size": "10.6",
+      "size": "15.2",
       "frames": 1204,
-      "zip": "https://github.com/ElainaChina/xiaoai-market/releases/download/pets-v1/shenshen.zip"
+      "zip": "https://github.com/ElainaChina/xiaoai-market/releases/download/pets-v2/shenshen.zip"
     }
   ]
 }
