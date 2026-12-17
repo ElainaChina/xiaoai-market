@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "name": "小艾形象包",
+  "updated": "2026-12-17",
+  "note": "内置的只有基础动作（呼吸 / 点一下 / 睡觉）。想要摸头、闲逛、工作状态、随机小动作，下这个完整包——装完自动切成当前形象，不想要了在「桌宠 › 高级」里卸载。",
+  "pets": [
+    {
+      "id": "shenshen",
+      "name": "鲸鱼娘 · 完整",
+      "version": "4.0.0",
+      "description": "26 段动作 / 24fps：摸头、戳、被拎起、睡觉三段、工作状态六段、随机小动作、闲逛",
+      "author": "原案 @上善无形 · 女仆装 @ZipZipPipe（社区二创）",
+      "license": "CC BY-NC-SA 4.0",
+      "size": "10.6",
+      "frames": 1204,
+      "zip": "https://github.com/ElainaChina/xiaoai-market/releases/download/pets-v1/shenshen.zip"
+    }
+  ]
+}
